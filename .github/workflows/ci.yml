@@ -11,5 +11,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
+      - name: Install Poppler (PDF checks used by tests)
+        run: brew install poppler
       - run: cargo build --release --locked
       - run: cargo test --release --locked

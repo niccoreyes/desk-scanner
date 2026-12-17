@@ -41,7 +41,7 @@ The app is signed locally, not notarized. The first time, right-click the app an
 
 ## Build from source
 
-You need Xcode Command Line Tools and a Rust toolchain with edition 2024 support.
+You need Xcode Command Line Tools, a Rust toolchain with edition 2024 support, and Poppler for the PDF tests (`brew install poppler`).
 
 ```sh
 git clone https://github.com/niccoreyes/desk-scanner.git
