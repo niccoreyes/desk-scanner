@@ -1,0 +1,12 @@
+[package]
+name = "desk-scanner"
+version = "1.0.0"
+edition = "2024"
+
+[dependencies]
+eframe = { version = "0.32.3", default-features = false, features = ["glow","default_fonts"] }
+pdf-writer = "0.12"
+egui-phosphor = "0.10"
+[build-dependencies]
+cc = "1"
+
